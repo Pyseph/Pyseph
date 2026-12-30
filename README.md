@@ -5,15 +5,15 @@
 </picture>
 </a>
 
-I'm one of the leads on [Anime Vanguards](https://www.roblox.com/games/16146832113/Anime-Vanguards), and I make the calls on its backend and engineering design. Outside of that I build tools for other Roblox developers.
+I'm a lead developer on [Vanguards](https://www.roblox.com/games/16146832113/Anime-Vanguards), handling its backend & engineering design, as well as 10x'ing all our developers shipping speeds. Outside of that I also build tools to empower Roblox developers.
 
-There's more on [pyseph.sh](https://pyseph.sh).
+More info can be found on [pyseph.sh](https://pyseph.sh).
 
 <br>
 
-### anime vanguards
+### vanguards
 
-<a href="https://www.roblox.com/games/16146832113/Anime-Vanguards"><img src="assets/anime-vanguards.jpg" alt="Anime Vanguards key art" width="100%"></a>
+<a href="https://www.roblox.com/games/16146832113/Anime-Vanguards"><img src="assets/anime-vanguards.jpg" alt="Vanguards key art" width="100%"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/av-stats-dark.svg">
