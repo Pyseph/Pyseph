@@ -20,7 +20,7 @@ More info can be found on [pyseph.sh](https://pyseph.sh).
   <img alt="2.05B visits, 340K peak concurrent players, 1.99M favorites, 96.7% rating" src="assets/av-stats-light.svg" width="100%">
 </picture>
 
-A tower defense game from Kitawari. It launched in September 2024 and was the top-earning game on Roblox within ten days. I've been on it since before launch.
+A tower defense game from Kitawari I've been a part of since pre-release that launched in September 2024, and quickly became the top-earning game on Roblox within ten days.
 
 - **Backend.** How the game's services are split up, what they own, and how live servers talk to them.
 - **Netcode and performance.** Replication, packet budgets, and telemetry from live sessions that shows what's actually slow in production.
